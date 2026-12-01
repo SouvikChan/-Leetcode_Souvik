@@ -34,6 +34,7 @@ Leetcode
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
 | [1390-four-divisors](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/1390-four-divisors) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/1878-check-if-array-is-sorted-and-rotated) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -159,6 +160,7 @@ Leetcode
 | [0118-pascals-triangle](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0198-house-robber) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## String
 |  |
 | ------- |
