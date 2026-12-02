@@ -9,10 +9,9 @@ public:
         while(child < g.size() && cookies <s.size()){
             if(s[cookies] >= g[child]){
                 child++;
-                cnt++;
             }
             cookies++;
         }
-        return cnt;
+        return child;
     }
 };
