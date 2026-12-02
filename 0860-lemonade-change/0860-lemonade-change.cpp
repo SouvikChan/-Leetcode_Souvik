@@ -1,31 +1,31 @@
 class Solution {
 public:
     bool lemonadeChange(vector<int>& bills) {
-        int size = bills.size();
-        int five =0, ten =0;
-        for(int bill : bills){
-            if(bill == 5){
-                five++;
+        map<int,int>mp;
+        for(auto bill:bills){
+            if(bill==5){
+                mp[5]++;;
             }
-            else if(bill == 10){
-                if(five ==0 ){
+            else if(bill==10){
+                if(mp[5]==0){
                     return false;
                 }
-                five--;
-                ten++;
+                mp[5]--;
+                mp[10]++;
             }
-            else if (bill == 20) {
-                if (ten > 0 && five > 0) {
-                    ten--;
-                    five--;
+            else if(bill==20){
+                if(mp[10]>0 && mp[5]>0){
+                    mp[10]--;
+                    mp[5]--;
                 }
-                else if (five >= 3) {
-                    five -= 3;
+                else if(mp[5]>=3){
+                    mp[5]-=3;
                 }
-                else {
+                else{
                     return false;
                 }
             }
+            
         }
         return true;
     }
