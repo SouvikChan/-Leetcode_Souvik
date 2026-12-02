@@ -11,6 +11,7 @@ Leetcode
 | [0027-remove-element](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0074-search-a-2d-matrix) |
@@ -155,6 +156,7 @@ Leetcode
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0005-longest-palindromic-substring) |
+| [0055-jump-game](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0118-pascals-triangle) |
@@ -182,6 +184,7 @@ Leetcode
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0860-lemonade-change) |
 ## Quicksort
