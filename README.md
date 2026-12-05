@@ -23,6 +23,7 @@ Leetcode
 | [0169-majority-element](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0198-house-robber) |
+| [0209-minimum-size-subarray-sum](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0268-missing-number) |
@@ -81,6 +82,7 @@ Leetcode
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0074-search-a-2d-matrix) |
+| [0209-minimum-size-subarray-sum](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0704-binary-search) |
@@ -184,6 +186,7 @@ Leetcode
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0643-maximum-average-subarray-i) |
 ## Simulation
 |  |
@@ -212,4 +215,8 @@ Leetcode
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
