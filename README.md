@@ -28,6 +28,7 @@ Leetcode
 | [0268-missing-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0704-binary-search) |
@@ -74,6 +75,7 @@ Leetcode
 | [0217-contains-duplicate](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -99,16 +101,19 @@ Leetcode
 | [0217-contains-duplicate](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0455-assign-cookies) |
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
 ## Merge Sort
 |  |
@@ -117,6 +122,7 @@ Leetcode
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
 ## Radix Sort
 |  |
@@ -127,6 +133,7 @@ Leetcode
 | ------- |
 | [0169-majority-element](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
 ## Matrix
 |  |
@@ -199,4 +206,8 @@ Leetcode
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0169-majority-element) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
