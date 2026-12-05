@@ -31,6 +31,7 @@ Leetcode
 | [0347-top-k-frequent-elements](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0485-max-consecutive-ones) |
+| [0643-maximum-average-subarray-i](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0860-lemonade-change) |
 | [0948-sort-an-array](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0948-sort-an-array) |
@@ -183,6 +184,7 @@ Leetcode
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/SouvikChan/-Leetcode_Souvik/tree/master/0643-maximum-average-subarray-i) |
 ## Simulation
 |  |
 | ------- |
